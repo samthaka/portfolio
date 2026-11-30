@@ -4,10 +4,11 @@ const projects = [
   {
     number: '01',
     name: 'CRPAS',
+    github: 'https://github.com/samthaka/crpas',
     type: 'Climate-aware agriculture',
     description:
-      'A Django platform for Kenyan farmers with GPS farm profiles, Open-Meteo weather and soil data, Groq-generated planting advice, and risk alerts delivered by web, email, and SMS.',
-    tags: ['Python', 'Django', 'PostgreSQL', 'Open-Meteo', 'Groq', 'GIS'],
+      'A Django and PostgreSQL advisory platform for farmers featuring GPS field mapping, Open-Meteo weather/soil ingestion, Groq AI crop guidance, and scheduled multi-channel risk alerts via web, email, and SMS..',
+    tags: ['Python', 'Django', 'PostgreSQL', 'Open-Meteo', 'GIS', 'Docker', ],
     visual: 'agriculture',
     artwork: {
       label: 'CLIMATE / FIELD INSIGHTS',
@@ -19,9 +20,10 @@ const projects = [
   {
     number: '02',
     name: 'SMS Gateway',
+    github: 'https://github.com/samthaka/sms_gateway',
     type: 'Desktop · Android SMS',
     description:
-      'A local-first desktop and Android app for spreadsheet-based SMS campaigns, with QR device pairing, a persistent message queue, and carrier delivery reports.',
+      'A local-first desktop and Android SMS gateway for bulk spreadsheet campaigns, eliminating third-party gateway fees with QR device pairing, an offline-resilient SQLite queue, and real-time delivery tracking..',
     tags: ['TypeScript', 'Electron', 'React Native', 'Kotlin', 'SQLite'],
     visual: 'sms',
     artwork: {
@@ -34,10 +36,11 @@ const projects = [
   {
     number: '03',
     name: 'E-commerce System',
+    github: 'https://github.com/samthaka/E-Commerce',
     type: 'Online store · Payments & shipping',
     description:
-      'A Django storefront with customer accounts, Google sign-in, vendor inventory, and a Redis-backed catalog, plus Stripe payments and Shippo shipping.',
-    tags: ['Python', 'Django', 'MySQL', 'Redis', 'Stripe', 'Shippo'],
+      'A multi-vendor Django storefront featuring Google OAuth, a Redis-cached product catalog, Stripe checkout, and Shippo shipment tracking-served via Gunicorn and Nginx.',
+    tags: ['Python', 'Django', 'MySQL', 'Redis', 'Jenkins', 'Docker', 'Nginx'],
     visual: 'commerce',
     artwork: {
       label: 'SHOP / PAYMENTS / DELIVERY',
@@ -49,10 +52,11 @@ const projects = [
   {
     number: '04',
     name: 'MatchCV',
+    github: 'https://github.com/samthaka/matchcv',
     type: 'Resume parsing · Candidate tools',
     description:
-      'A React and TypeScript workspace with an Express API for verified accounts, PDF/DOCX resume parsing, Gemini-generated structured drafts, and saved resume previews.',
-    tags: ['React', 'TypeScript', 'Express', 'MongoDB', 'Gemini'],
+      'A React and TypeScript resume workspace backed by an Express API with verified auth, PDF/DOCX extraction, schema-validated Gemini restructuring, and versioned draft previews.',
+    tags: ['React', 'TypeScript', 'Express', 'MongoDB', 'Docker', 'Kubernetes'],
     visual: 'matchcv',
     artwork: {
       label: 'RESUME / PARSING / DRAFT',
@@ -110,6 +114,15 @@ function ProjectCard({ project }) {
     <article className={`project-card project-card--${project.visual}`}>
       <div className={`project-preview preview--${project.visual}`}>
         <span className="preview-number">{project.number} / {String(projects.length).padStart(2, '0')}</span>
+        <a
+          className="project-github"
+          href={project.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`View ${project.name} on GitHub`}
+        >
+          GitHub <ArrowIcon diagonal />
+        </a>
         <br />
         <p className="preview-description">{project.description}</p>
         <br />
@@ -155,13 +168,13 @@ function App() {
       <section className="hero page-wrap" id="home">
         <div className="hero-copy">
           <div className="eyebrow">FULL-STACK DEVELOPMENT <span className="eyebrow-divider">/</span> DevOps</div>
-          <h2>Building secure<br />viable <span className="hero-highlight">systems<span className="hero-period">.</span></span></h2>
+          <h2>Building reliable<br /> <span className="hero-highlight">systems<span className="hero-period">.</span></span></h2>
           <div className="hero-bottom">
-            <p>Hello, I&apos;m Samuel Thaka, a versatile full-stack software developer and DevOps engineer adept in building full-stack applications.</p>
+            <p>Hello, I&apos;m Samuel Thaka, a full-stack developer and DevOps engineer adept in building resilient web applications, automated workflows and hosting solutions.</p>
             <a href="#work" className="text-link">Explore my work <ArrowIcon /></a>
           </div>
         </div>
-        <img className="hero-portrait" src={`${import.meta.env.BASE_URL}image-3.jpg`} alt="Samuel Thaka" />
+        <img className="hero-portrait" src={`${import.meta.env.BASE_URL}image-5.jpg`} alt="Samuel Thaka" />
         <div className="hero-side-note" aria-hidden="true">
           <span>SOFTWARE</span><i /><span>DATA</span><i /><span>DEVOPS</span>
         </div>
@@ -243,17 +256,45 @@ function App() {
           </div>
           <div className="skill-group">
             <h3>Cloud Services & DevOps Tools</h3>
-            <p>AWS, GCP, Git, GitHub, Docker, Kubernetes, Postman, API integration</p>
+            <p>AWS, Git, GitHub, Docker, Kubernetes, Postman, Jenkins</p>
           </div>
         </div>
       </section>
 
       <section className="about-section page-wrap" id="about">
-        <div className="about-label"><span className="section-kicker">ABOUT SAMUEL</span><span className="about-scribble">✳</span></div>
+        <div className="about-label">
+          <div className="about-label-content">
+            <span className="section-kicker">ABOUT SAMUEL</span>
+          </div>
+          <div className="social-links" aria-label="Social profiles">
+            <a
+              href="https://www.linkedin.com/in/samthaka"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Samuel Thaka on LinkedIn"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <rect width="24" height="24" rx="3" fill="currentColor" />
+                <path d="M6.6 9.5v8.2H9V9.5H6.6Zm1.2-4.1a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8ZM11 17.7h2.4v-4.1c0-1.08.2-2.13 1.55-2.13 1.32 0 1.34 1.24 1.34 2.2v4.03h2.4v-4.55c0-2.24-.48-3.96-3.1-3.96-1.26 0-2.1.69-2.44 1.35h-.03V9.5H11v8.2Z" fill="#171c24" />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/samthaka"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Samuel Thaka on GitHub"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path fill="currentColor" fillRule="evenodd" d="M12 1.5A10.5 10.5 0 0 0 8.68 21.95c.53.1.72-.23.72-.51 0-.25-.01-1.08-.01-1.96-2.94.64-3.56-1.25-3.56-1.25-.48-1.22-1.17-1.55-1.17-1.55-.96-.65.07-.64.07-.64 1.07.08 1.63 1.1 1.63 1.1.94 1.61 2.47 1.15 3.07.88.09-.68.37-1.15.67-1.41-2.35-.27-4.82-1.17-4.82-5.22 0-1.15.41-2.09 1.09-2.83-.11-.27-.47-1.35.1-2.81 0 0 .89-.29 2.91 1.08A10.1 10.1 0 0 1 12 6.3c.9 0 1.8.12 2.64.35 2.02-1.37 2.91-1.08 2.91-1.08.58 1.46.21 2.54.1 2.81.68.74 1.09 1.68 1.09 2.83 0 4.06-2.48 4.94-4.84 5.2.38.33.72.97.72 1.96 0 1.42-.01 2.56-.01 2.91 0 .28.19.62.73.51A10.5 10.5 0 0 0 12 1.5Z" clipRule="evenodd" />
+              </svg>
+            </a>
+          </div>
+          <span className="about-scribble" aria-hidden="true">✳</span>
+        </div>
         <div className="about-copy">
-          <h2>Full-stack software developer and DevOps engineer with a customer-focused approach to solving technical problems.</h2>
+          <h2>Full-stack software developer and DevOps engineer focused on building resilient applications and automated deployment pipelines.</h2>
           <div className="about-bottom">
-            <p>Experienced in building responsive frontends, backend services, REST APIs, and database-backed applications while supporting reliable office operations.</p>
+            <p>Experienced in designing responsive frontends, REST APIs, and database-backed services, and deploying them behind Linux, Nginx, Docker, and reverse-proxy infrastructure.</p>
             <a href="mailto:samuelthaka9@gmail.com" className="contact-button">Get in touch <span>Email Samuel <ArrowIcon diagonal /></span></a>
           </div>
         </div>

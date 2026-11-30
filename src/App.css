@@ -424,6 +424,33 @@
   letter-spacing: -0.055em;
 }
 
+.project-github {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  right: 18px;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #d7d9cc;
+  font-size: 11px;
+  text-decoration: none;
+  border-bottom: 1px solid #5f6857;
+  transition: color 180ms ease, border-color 180ms ease;
+}
+
+.project-github:hover,
+.project-github:focus-visible {
+  color: var(--lime);
+  border-color: var(--lime);
+}
+
+.project-github .arrow-icon {
+  width: 14px;
+  height: 14px;
+}
+
 .preview-description {
   align-self: flex-start;
   max-width: min(500px, 82%);
@@ -570,9 +597,51 @@
 }
 
 .about-label {
+  position: relative;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
+}
+
+.about-label-content {
+  display: flex;
+  align-items: flex-end;
+  margin-left: auto;
+  margin-right: 15%;
+  padding-top: 2px;
+}
+
+.social-links {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.social-links a {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #d7d9cc;
+  border: 1px solid #ffffff1c;
+  border-radius: 4px;
+  transition: color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  color: var(--lime);
+  border-color: var(--lime);
+  transform: translateY(-2px);
+}
+
+.social-links svg {
+  width: 18px;
+  height: 18px;
 }
 
 .about-scribble {
