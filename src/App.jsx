@@ -37,6 +37,7 @@ const projects = [
     number: '03',
     name: 'E-commerce System',
     github: 'https://github.com/samthaka/E-Commerce',
+    live: 'https://ecommerce.samthaka.com/',
     type: 'Online store · Payments & shipping',
     description:
       'A multi-vendor Django storefront featuring Google OAuth, a Redis-cached product catalog, Stripe checkout, and Shippo shipment tracking-served via Gunicorn and Nginx.',
@@ -114,15 +115,28 @@ function ProjectCard({ project }) {
     <article className={`project-card project-card--${project.visual}`}>
       <div className={`project-preview preview--${project.visual}`}>
         <span className="preview-number">{project.number} / {String(projects.length).padStart(2, '0')}</span>
-        <a
-          className="project-github"
-          href={project.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`View ${project.name} on GitHub`}
-        >
-          GitHub <ArrowIcon diagonal />
-        </a>
+        <div className="project-links">
+          {project.live && (
+            <a
+              className="project-link"
+              href={project.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`View ${project.name} live`}
+            >
+              Live <ArrowIcon diagonal />
+            </a>
+          )}
+          <a
+            className="project-link"
+            href={project.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`View ${project.name} on GitHub`}
+          >
+            GitHub <ArrowIcon diagonal />
+          </a>
+        </div>
         <br />
         <p className="preview-description">{project.description}</p>
         <br />

@@ -424,11 +424,17 @@
   letter-spacing: -0.055em;
 }
 
-.project-github {
+.project-links {
   position: absolute;
   z-index: 2;
   top: 12px;
   right: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.project-link {
   flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
@@ -440,13 +446,13 @@
   transition: color 180ms ease, border-color 180ms ease;
 }
 
-.project-github:hover,
-.project-github:focus-visible {
+.project-link:hover,
+.project-link:focus-visible {
   color: var(--lime);
   border-color: var(--lime);
 }
 
-.project-github .arrow-icon {
+.project-link .arrow-icon {
   width: 14px;
   height: 14px;
 }
