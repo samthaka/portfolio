@@ -216,21 +216,38 @@ function App() {
           <p>Hands-on software development and<br />first-line technical support.</p>
         </div>
         <div className="career-grid">
-          <article className="career-card">
-            <div className="career-card-heading">
-              <div>
-                <span className="project-type">MAY 2025 - AUGUST 2025</span>
-                <h3>Software Developer &amp; IT Support</h3>
+          <div className="career-history">
+            <article className="career-card">
+              <div className="career-card-heading">
+                <div>
+                  <span className="project-type">MAY 2025 - AUGUST 2025</span>
+                  <h3>Software Developer &amp; IT Support</h3>
+                </div>
+                <span className="career-location">THIKA, KENYA</span>
               </div>
-              <span className="career-location">THIKA, KENYA</span>
-            </div>
-            <p className="career-organization">Trail My Car (TMC)</p>
-            <ul className="experience-list">
-              <li>Built a local Flask dashboard with Python and Playwright to automate vehicle, tracker, and payment record checks across two web portals.</li>
-              <li>Added SQLite record storage, Excel imports, and resume/retry support to streamline daily lookups.</li>
-              <li>Deployed and maintained Windows software, and troubleshot staff workstations, applications, printers, and network issues.</li>
-            </ul>
-          </article>
+              <p className="career-organization">Trail My Car (TMC)</p>
+              <ul className="experience-list">
+                <li>Built a local Flask dashboard with Python and Playwright to automate vehicle, tracker, and payment record checks across two web portals.</li>
+                <li>Added SQLite record storage, Excel imports, and resume/retry support to streamline daily lookups.</li>
+                <li>Deployed and maintained Windows software, and troubleshot staff workstations, applications, printers, and network issues.</li>
+              </ul>
+            </article>
+            <article className="career-card">
+              <div className="career-card-heading">
+                <div>
+                  <span className="project-type">JULY 2025 - AUGUST 2025 · CONTRACT</span>
+                  <h3>Contract Software Developer</h3>
+                </div>
+                <span className="career-location">REMOTE</span>
+              </div>
+              <p className="career-organization">Global Media Monitoring Project (GMMP) — reports-2025</p>
+              <ul className="experience-list">
+                <li>Configured Django and Docker reporting defaults for the 2025 and 2020 historical benchmarks, and upgraded PostgreSQL from 9.6 to 14.</li>
+                <li>Rebuilt historical data lookups and fuzzy label/key matching across dozens of report sheets and JSON structures, preventing valid data from being dropped during imports.</li>
+                <li>Reviewed existing code, identified and fixed bugs, and added primary-, secondary-, and tertiary-level cross-tabulations for gender-based violence reports.</li>
+              </ul>
+            </article>
+          </div>
           <article className="career-card education-card">
             <span className="project-type">EDUCATION</span>
             <h3>Bachelor of Science in Computer Science</h3>

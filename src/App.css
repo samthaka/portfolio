@@ -495,6 +495,11 @@
   gap: 18px;
 }
 
+.career-history {
+  display: grid;
+  gap: 18px;
+}
+
 .career-card {
   padding: 24px;
   border: 1px solid var(--panel-border);
@@ -547,7 +552,8 @@
 .education-card {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  align-self: start;
+  justify-content: flex-start;
 }
 
 .education-card h3 {
