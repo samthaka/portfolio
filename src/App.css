@@ -491,12 +491,7 @@
 
 .career-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(240px, 0.8fr);
-  gap: 18px;
-}
-
-.career-history {
-  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -550,14 +545,20 @@
 }
 
 .education-card {
-  display: flex;
-  flex-direction: column;
-  align-self: start;
-  justify-content: flex-start;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) minmax(220px, auto);
+  align-items: center;
+  gap: 18px;
 }
 
 .education-card h3 {
   font-size: 22px;
+  margin: 0;
+}
+
+.education-card .career-organization {
+  margin: 0;
 }
 
 .education-note {
@@ -792,6 +793,11 @@
 
   .career-grid {
     grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    grid-template-columns: 1fr;
+    gap: 8px;
   }
 
   .skills-grid {
