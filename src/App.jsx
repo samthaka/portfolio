@@ -220,7 +220,7 @@ function App() {
             <div className="career-card-heading">
               <div>
                 <span className="project-type">MAY 2025 - AUGUST 2025</span>
-                <h3>Software Developer &amp; IT Support</h3>
+                <h3>Software Developer &amp; IT Support Intern</h3>
               </div>
               <span className="career-location">THIKA, KENYA</span>
             </div>
@@ -239,7 +239,7 @@ function App() {
               </div>
               <span className="career-location">REMOTE</span>
             </div>
-            <p className="career-organization">Global Media Monitoring Project (GMMP) - reports-2025</p>
+            <p className="career-organization">Global Media Monitoring Project (GMMP) 2025 Reports </p>
             <ul className="experience-list">
               <li>Configured Django and Docker reporting defaults for the 2025 and 2020 historical benchmarks, and upgraded PostgreSQL from 9.6 to 14.</li>
               <li>Rebuilt historical data lookups and fuzzy label/key matching across dozens of report sheets and JSON structures, preventing valid data from being dropped during imports.</li>
