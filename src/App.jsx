@@ -235,7 +235,7 @@ function App() {
             <div className="career-card-heading">
               <div>
                 <span className="project-type">JULY 2025 - AUGUST 2025 · CONTRACT</span>
-                <h3>Contract Software Developer</h3>
+                <h3>Freelance Software Developer</h3>
               </div>
               <span className="career-location">REMOTE</span>
             </div>
