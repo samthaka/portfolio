@@ -249,7 +249,7 @@ function App() {
           <article className="career-card education-card">
             <span className="project-type">EDUCATION</span>
             <h3>Bachelor of Science in Computer Science</h3>
-            <p className="career-organization">Graduating December 2026</p>
+            <p className="career-organization">August 2022 - December 2026</p>
           </article>
         </div>
       </section>
